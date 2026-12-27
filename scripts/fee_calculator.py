@@ -2,7 +2,7 @@
 """Calculate Fomo standard spot fees with and without referral code nuker.
 
 Standard spot fee: 0.50%
-With nuker:        0.45%  (10% lifetime discount)
+With nuker:        0.45%  (10% discount with no published end date)
 
 The major-token rate (0.05%) and small Solana fixed fees are unchanged and
 are outside the scope of this calculator.
