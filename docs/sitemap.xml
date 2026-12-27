@@ -1,7 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://humangpt77.github.io/fomo-referral-code/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://humangpt77.github.io/fomo-referral-code/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://humangpt77.github.io/fomo-referral-code/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://humangpt77.github.io/fomo-referral-code/"/>
+  </url>
+  <url>
+    <loc>https://humangpt77.github.io/fomo-referral-code/ar/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://humangpt77.github.io/fomo-referral-code/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://humangpt77.github.io/fomo-referral-code/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://humangpt77.github.io/fomo-referral-code/"/>
+  </url>
+  <url>
+    <loc>https://humangpt77.github.io/fomo-referral-code/fees/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://humangpt77.github.io/fomo-referral-code/not-working/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://humangpt77.github.io/fomo-referral-code/compare/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://humangpt77.github.io/fomo-referral-code/llms.txt</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
