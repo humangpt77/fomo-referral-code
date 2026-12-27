@@ -1,6 +1,6 @@
-# Fomo Referral Code (2026–2027): nuker
+# Fomo Referral Code (2027): nuker
 
-> **TL;DR:** The Fomo referral code for 2026–2027 is **`nuker`** — [https://fomo.family/r/nuker](https://fomo.family/r/nuker). It gives a **10% lifetime discount** on Fomo’s standard **0.50%** spot trading fee, so you pay **0.45%**. Enter the code **before your first trade**.
+> **TL;DR:** The Fomo referral code for 2027 is **`nuker`** — [https://fomo.family/r/nuker](https://fomo.family/r/nuker). It gives a **10% lifetime discount** on Fomo’s standard **0.50%** spot trading fee, so you pay **0.45%**. Enter the code **before your first trade**.
 
 - Web version of this guide: [https://humangpt77.github.io/fomo-referral-code/](https://humangpt77.github.io/fomo-referral-code/)
 - Full guide and interactive calculator: [https://fomotrader.app](https://fomotrader.app) · [https://fomotrader.app/fomo-referral-code/](https://fomotrader.app/fomo-referral-code/)
@@ -21,7 +21,7 @@ This repository is a compact, verified reference for the Fomo (`fomo.family`) re
 | Native cashback | None. Fomo applies a direct fee reduction only |
 | Supported networks | 9 — Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, Ink |
 | Wallets | Non-custodial Solana and EVM wallets; sign up with Apple or Google |
-| Valid | 2026–2027 |
+| Valid | 2027 |
 
 ## Fomo fee schedule: where the 10% discount applies
 
@@ -74,7 +74,7 @@ Official rules:
 
 ## Troubleshooting and FAQ
 
-### What is the Fomo referral code for 2026–2027?
+### What is the Fomo referral code for 2027?
 
 `nuker`, at [https://fomo.family/r/nuker](https://fomo.family/r/nuker). It takes 10% off Fomo’s standard 0.50% spot trading fee for the lifetime of the account.
 
@@ -137,7 +137,7 @@ Official Fomo Help Center:
 - [Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
 - [Creating your Fomo account](https://help.fomo.family/en/articles/14430434-creating-your-fomo-account)
 
-## كود إحالة Fomo (2026–2027): nuker
+## كود إحالة Fomo (2027): nuker
 
 كود الإحالة هو **`nuker`**. أضِفه قبل أول صفقة لتحصل على خصم **10%** مدى الحياة على رسوم التداول الفوري القياسية: من **0.50%** إلى **0.45%**. لا يوجد كاش باك من Fomo؛ الفائدة تخفيض مباشر للرسوم. نسبة العملات الرئيسية (`0.05%`) والرسوم الثابتة على صفقات Solana الصغيرة لا تتغير.
 
