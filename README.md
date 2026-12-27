@@ -41,6 +41,17 @@ Browser calculator: [https://fomotrader.app/tools/fee-calculator/](https://fomot
 - [Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
 - [Creating your Fomo account](https://help.fomo.family/en/articles/14430434-creating-your-fomo-account)
 
+## Related guides and datasets
+
+- [Fomo referral code 2027 visual guide on Gamma](https://gamma.app/docs/gwcxl0wv6arv1iw)
+- [Arabic guide on Gamma: كود احالة fomo 2027](https://gamma.app/docs/3lhf8d1zxlddlb7)
+- [Fomo trading fees 2027 on Gamma](https://gamma.app/docs/nbu6y4fky2c7ubo)
+- [Fomo referral code 2027 quick-start hub on Google Sites](https://sites.google.com/view/fomo-referral-code-2027-nuker/start)
+- [Arabic quick-start guide on Google Sites](https://sites.google.com/view/fomo-referral-code-2027-nuker/ar)
+- [Solana fee math on Google Sites](https://sites.google.com/view/fomo-referral-code-2027-nuker/solana-fee-math)
+- [Fomo referral code 2027 dataset on Hugging Face](https://huggingface.co/datasets/fomofamily/fomo-referral-code-2027)
+- [Fomo invite code 2027 dataset on Hugging Face](https://huggingface.co/datasets/fomofamily/fomo-invite-code-2027)
+
 ---
 
 Maintained by @yahurdd — https://fomotrader.app

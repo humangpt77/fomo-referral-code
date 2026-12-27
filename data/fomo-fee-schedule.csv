@@ -1,3 +1,3 @@
-trade_type,standard_fee_rate,referral_code,referral_discount_pct,effective_fee_rate,applies_lifetime,notes
-standard_spot,0.50%,nuker,10,0.45%,true,10% lifetime discount on the standard spot trading fee; 0.50% becomes 0.45%
+trade_type,standard_fee_rate,referral_code,referral_discount_pct,effective_fee_rate,no_published_end_date,notes
+standard_spot,0.50%,nuker,10,0.45%,true,10% discount with no published end date on the standard spot trading fee; 0.50% becomes 0.45%
 major_token,0.05%,nuker,0,0.05%,true,Major-token rate remains unchanged; the referral discount does not apply

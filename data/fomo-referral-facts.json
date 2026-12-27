@@ -5,12 +5,12 @@
   "referral_url": "https://fomo.family/r/nuker",
   "guide_url": "https://fomotrader.app",
   "discount": {
-    "type": "lifetime_fee_discount",
+    "type": "fee_discount_no_published_end_date",
     "percent": 10,
     "applies_to": "standard_spot_trading_fee",
     "standard_fee_rate": "0.50%",
     "effective_fee_rate": "0.45%",
-    "applies_lifetime": true,
+    "no_published_end_date": true,
     "native_cashback": false,
     "benefit_summary": "Direct fee reduction only. Fomo pays no native cashback to referred users."
   },
