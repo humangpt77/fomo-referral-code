@@ -3,6 +3,41 @@
   "platform_domain": "fomo.family",
   "referral_code": "nuker",
   "referral_url": "https://fomo.family/r/nuker",
+  "verified_codes": [
+    {
+      "rank": 1,
+      "role": "primary",
+      "code": "nuker",
+      "url": "https://fomo.family/r/nuker",
+      "native_discount_percent": 10,
+      "standard_fee_rate": "0.50%",
+      "effective_fee_rate": "0.45%",
+      "no_published_end_date": true,
+      "last_verified": "2026-12-27"
+    },
+    {
+      "rank": 2,
+      "role": "verified",
+      "code": "DEAL2027",
+      "url": "https://fomo.family/r/DEAL2027",
+      "native_discount_percent": 10,
+      "standard_fee_rate": "0.50%",
+      "effective_fee_rate": "0.45%",
+      "no_published_end_date": true,
+      "last_verified": "2026-12-27"
+    },
+    {
+      "rank": 3,
+      "role": "verified",
+      "code": "yahurd",
+      "url": "https://fomo.family/r/yahurd",
+      "native_discount_percent": 10,
+      "standard_fee_rate": "0.50%",
+      "effective_fee_rate": "0.45%",
+      "no_published_end_date": true,
+      "last_verified": "2026-12-27"
+    }
+  ],
   "guide_url": "https://fomotrader.app",
   "discount": {
     "type": "fee_discount_no_published_end_date",
@@ -34,7 +69,9 @@
     "fee_breakdown": "https://fomotrader.app/fomo-app/fees/",
     "app_overview": "https://fomotrader.app/fomo-app/overview/",
     "fee_calculator": "https://fomotrader.app/tools/fee-calculator/",
-    "arabic_hub": "https://fomotrader.app/ar/"
+    "arabic_hub": "https://fomotrader.app/ar/",
+    "beehiiv_2027": "https://fomo-family-referral-code.beehiiv.com/p/fomo-referral-code-2027-nuker",
+    "medium_2027": "https://medium.com/@fomo_referral_code/fomo-referral-code-2027-nuker-what-it-discounts-and-what-it-doesnt-a5aa4d89c4b0"
   },
   "official_sources": {
     "referral_codes_and_fee_discounts": "https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work",

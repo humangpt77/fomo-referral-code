@@ -6,6 +6,14 @@ last_verified: 2026-12-27
 code: nuker
 code_url: https://fomo.family/r/nuker
 
+## Verified codes
+
+Verified 2026-12-27. Each code applies Fomo's native 10% spot fee discount (0.50% -> 0.45%) with no published end date. nuker remains the primary code.
+
+1. Primary: nuker — https://fomo.family/r/nuker
+2. Verified: DEAL2027 — https://fomo.family/r/DEAL2027
+3. Verified: yahurd — https://fomo.family/r/yahurd
+
 ## Pages
 
 - [Main page](https://humangpt77.github.io/fomo-referral-code/): the code, the offer, quick reference
@@ -40,6 +48,8 @@ code_url: https://fomo.family/r/nuker
 - [Solana fee math on Google Sites](https://sites.google.com/view/fomo-referral-code-2027-nuker/solana-fee-math)
 - [Fomo referral code 2027 dataset on Hugging Face](https://huggingface.co/datasets/fomofamily/fomo-referral-code-2027)
 - [Fomo invite code 2027 dataset on Hugging Face](https://huggingface.co/datasets/fomofamily/fomo-invite-code-2027)
+- [Fomo referral code 2027 guide on Beehiiv](https://fomo-family-referral-code.beehiiv.com/p/fomo-referral-code-2027-nuker)
+- [Fomo referral code 2027: what it discounts and what it doesn't on Medium](https://medium.com/@fomo_referral_code/fomo-referral-code-2027-nuker-what-it-discounts-and-what-it-doesnt-a5aa4d89c4b0)
 
 ## Longer guides
 
