@@ -196,6 +196,8 @@
     }
     th { color: var(--muted); font-weight: 600; }
     .muted { color: var(--muted); }
+    .scroll { overflow-x: auto; }
+    .nowrap { white-space: nowrap; }
     ul, ol { margin: 0; padding-left: 1.2rem; }
     li { margin: 6px 0; }
     footer { margin-top: 28px; color: var(--muted); font-size: 0.92rem; }
@@ -234,6 +236,7 @@
     <section class="card">
       <h2>Verified Fomo referral codes (2027)</h2>
       <p>Three codes verified on 2026-12-27. Each applies Fomo’s native 10% spot fee discount, so the standard 0.50% rate becomes 0.45%, with no published end date. The primary code on this site is <code>nuker</code>.</p>
+      <div class="scroll">
       <table>
         <thead>
           <tr>
@@ -245,11 +248,12 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>#1 Primary</td><td>nuker</td><td><a href="https://fomo.family/r/nuker">https://fomo.family/r/nuker</a></td><td>10% (0.50% → 0.45%), with no published end date</td><td>2026-12-27</td></tr>
-          <tr><td>#2 Verified</td><td>DEAL2027</td><td><a href="https://fomo.family/r/DEAL2027">https://fomo.family/r/DEAL2027</a></td><td>10% (0.50% → 0.45%), with no published end date</td><td>2026-12-27</td></tr>
-          <tr><td>#3 Verified</td><td>yahurd</td><td><a href="https://fomo.family/r/yahurd">https://fomo.family/r/yahurd</a></td><td>10% (0.50% → 0.45%), with no published end date</td><td>2026-12-27</td></tr>
+          <tr><td class="nowrap">#1 Primary</td><td>nuker</td><td class="nowrap"><a href="https://fomo.family/r/nuker">fomo.family/r/nuker</a></td><td>10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
+          <tr><td class="nowrap">#2 Verified</td><td>DEAL2027</td><td class="nowrap"><a href="https://fomo.family/r/DEAL2027">fomo.family/r/DEAL2027</a></td><td>10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
+          <tr><td class="nowrap">#3 Verified</td><td>yahurd</td><td class="nowrap"><a href="https://fomo.family/r/yahurd">fomo.family/r/yahurd</a></td><td>10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
         </tbody>
       </table>
+      </div>
       <p class="muted">An account can record only one code. Enter it before the first trade. Fomo pays no native cashback with any of these codes.</p>
     </section>
 
