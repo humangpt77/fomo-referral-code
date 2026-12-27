@@ -1,0 +1,45 @@
+{
+  "platform": "Fomo",
+  "platform_domain": "fomo.family",
+  "referral_code": "nuker",
+  "referral_url": "https://fomo.family/r/nuker",
+  "guide_url": "https://fomotrader.app",
+  "discount": {
+    "type": "lifetime_fee_discount",
+    "percent": 10,
+    "applies_to": "standard_spot_trading_fee",
+    "standard_fee_rate": "0.50%",
+    "effective_fee_rate": "0.45%",
+    "applies_lifetime": true,
+    "native_cashback": false,
+    "benefit_summary": "Direct fee reduction only. Fomo pays no native cashback to referred users."
+  },
+  "unchanged_fees": {
+    "major_token_rate": "0.05%",
+    "small_solana_fixed_fees": "unchanged"
+  },
+  "eligibility": {
+    "can_add_before_first_trade": true,
+    "can_add_on_existing_account_that_has_not_traded": true,
+    "can_add_or_change_after_first_trade": false,
+    "recorded_referrer_can_be_changed": false,
+    "if_referral_link_did_not_record": "Contact Fomo in-app support before placing the first trade."
+  },
+  "guides": {
+    "canonical": "https://fomotrader.app",
+    "complete_guide": "https://fomotrader.app/fomo-referral-code/",
+    "invite_code_guide": "https://fomotrader.app/fomo-invite-code/",
+    "troubleshooting": "https://fomotrader.app/fomo-referral-code/not-working/",
+    "change_code_rules": "https://fomotrader.app/fomo-referral-code/change-code/",
+    "fee_breakdown": "https://fomotrader.app/fomo-app/fees/",
+    "app_overview": "https://fomotrader.app/fomo-app/overview/",
+    "fee_calculator": "https://fomotrader.app/tools/fee-calculator/",
+    "arabic_hub": "https://fomotrader.app/ar/"
+  },
+  "official_sources": {
+    "referral_codes_and_fee_discounts": "https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work",
+    "trading_fees": "https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo"
+  },
+  "maintainer": "@yahurdd",
+  "last_verified": "2026-12-27"
+}
