@@ -34,9 +34,9 @@ Verified 2026-12-28. Each code applies Fomo's native 10% spot fee discount (0.50
 
 ## Primary sources
 
-- [Referral codes](https://help.fomo.family/en/articles/15171268)
-- [Trading fees](https://help.fomo.family/en/articles/14436214)
-- [Account creation](https://help.fomo.family/en/articles/14430434)
+- [Referral codes](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work)
+- [Trading fees](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
+- [Account creation](https://help.fomo.family/en/articles/14430434-creating-your-fomo-account)
 
 ## Related guides and datasets
 

@@ -85,20 +85,20 @@
             "name": "What is the Fomo referral code for 2027?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The Fomo referral code is nuker (https://fomo.family/r/nuker). It gives a 10% discount with no published end date on Fomo's standard 0.50% spot trading fee, so eligible trades are charged 0.45%."
+              "text": "It is nuker. It gives a 10% discount with no published end date on Fomo's standard 0.50% spot trading fee, so eligible trades are charged 0.45%."
             }
           },
           {
             "@type": "Question",
-            "name": "Does the Fomo referral code nuker work on Solana's tiered fees?",
+            "name": "Does the Fomo invite code work on Solana's tiered fees?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "On Solana the fee depends on the route. On the lowest-fee route it is 0.10 USDC under 5 USDC, 2% from 5 to 47.50 USDC, 0.95 USDC from 47.50 to 190 USDC, and 0.50% from 190 USDC up. The referral discount lowers only the 0.50% rate, so on the lowest-fee route it applies to trades from 190 USDC up. The fixed amounts on small Solana trades stay the same."
+              "text": "On Solana the fee depends on the route. On the lowest-fee route it is 0.10 USDC under 5 USDC, 2% from 5 to 47.50 USDC, 0.95 USDC from 47.50 to 190 USDC, and 0.50% from 190 USDC up. The referral discount lowers only the 0.50% rate, so on the lowest-fee route it applies to trades from 190 USDC up. The fixed amounts on small Solana trades stay the same. Other Solana routes charge 0.50% with a 0.95 USDC minimum, so there the full 10% shows from 211.12 USDC."
             }
           },
           {
             "@type": "Question",
-            "name": "Does nuker change the 0.05% major-token fee?",
+            "name": "Does the code change the 0.05% major-token fee?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No. Select major tokens have a lowered 0.05% fee, and that rate stays 0.05% with or without a referral code."
@@ -106,10 +106,18 @@
           },
           {
             "@type": "Question",
-            "name": "Can I add the Fomo referral code after signing up or after my first trade?",
+            "name": "Can I add the code after signing up or after my first trade?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can add nuker any time before your first trade, including on an account that already exists but has not traded. After the first trade executes, a code cannot be added or changed, and a referrer that is already recorded cannot be swapped."
+              "text": "You can add it any time before your first trade, including on an account that already exists but has not traded. After the first trade executes, a code cannot be added or changed, and a referrer that is already recorded cannot be swapped."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "The code is not working. What should I check?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check that you have not traded yet, that no other referrer is recorded, and that the code is spelled in lowercase with no spaces. If a referral link did not record, contact Fomo in-app support before trading. More: troubleshooting guide."
             }
           },
           {
@@ -154,7 +162,7 @@
     main {
       max-width: 860px;
       margin: 0 auto;
-      padding: 32px 20px 64px;
+      padding: 24px 20px 64px;
     }
     h1, h2, h3 { line-height: 1.25; }
     h1 { font-size: 1.85rem; margin: 0 0 12px; }
@@ -169,34 +177,45 @@
       padding: 20px;
       margin: 16px 0;
     }
-    .kicker {
-      color: var(--green);
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      margin-bottom: 8px;
+    .answer { font-size: 1.12rem; }
+    .code-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
     }
     .code {
-      display: inline-block;
-      font-size: 1.6rem;
-      font-weight: 800;
+      font: 800 2.6rem/1.2 ui-monospace, "SF Mono", "Roboto Mono", "DejaVu Sans Mono", monospace;
       color: var(--green);
-      letter-spacing: 0.04em;
+      user-select: all;
     }
-    .cta {
-      display: inline-block;
-      margin: 8px 12px 0 0;
+    .copy {
+      min-height: 48px;
+      min-width: 8.5rem;
       padding: 10px 14px;
+      border: 1px solid var(--muted);
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy.done { border-color: var(--green); color: var(--green); }
+    .copy:focus-visible, a:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+    .cta {
+      display: block;
+      margin-top: 14px;
+      padding: 13px 14px;
       border-radius: 10px;
       background: var(--accent);
       color: #fff;
-      text-decoration: none;
+      font-size: 1.19rem;
       font-weight: 700;
+      text-align: center;
+      text-decoration: none;
     }
-    .cta.secondary {
-      background: transparent;
-      border: 1px solid var(--accent);
-      color: var(--text);
-    }
+    .key-facts { margin-top: 14px; font-weight: 600; }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -220,24 +239,29 @@
 </head>
 <body>
   <main>
-    <p class="kicker">Verified 2026-12-28 · Updated for 2027</p>
     <h1>Fomo Referral Code (2027): nuker</h1>
-    <section class="card">
-      <p>The Fomo referral code for 2027 is <span class="code">nuker</span>. Enter it before your first trade on fomo.family to get a <strong>10% discount with no published end date</strong> on Fomo’s standard spot trading fee: <strong>0.50%</strong> becomes <strong>0.45%</strong>.</p>
-      <p class="muted">Direct fee reduction only. Fomo pays no native cashback. The 0.05% major-token rate and the fixed fees on small Solana trades stay the same.</p>
-      <a class="cta" href="https://fomo.family/r/nuker">Use code nuker on fomo.family</a>
-      <a class="cta secondary" href="https://fomotrader.app/fomo-referral-code/">Full Fomo referral code guide</a>
+    <p class="answer">The Fomo referral code is <strong>nuker</strong>: 10% off the 0.50% standard spot fee (0.45%), no published end date.</p>
+    <section class="card answer-box" aria-label="Referral code">
+      <div class="code-row">
+        <span class="code" id="code">nuker</span>
+        <button type="button" class="copy" id="copy" aria-live="polite" hidden>Copy code</button>
+      </div>
+      <a class="cta" href="https://fomo.family/r/nuker" rel="noopener noreferrer nofollow sponsored">Open Fomo with nuker</a>
+      <ul class="key-facts">
+        <li>10% off spot fees: 0.50% → 0.45%</li>
+        <li>Enter before your first trade</li>
+      </ul>
     </section>
+    <p class="muted">Verified 2026-12-28 · Updated for 2027. This is a direct fee reduction: Fomo pays no native cashback, and the 0.05% major-token rate and the fixed fees on small Solana trades stay the same. Read the <a href="https://fomotrader.app/fomo-referral-code/">full Fomo referral code guide</a>.</p>
 
     <section class="card">
-      <h2>Fomo referral code nuker: quick reference</h2>
+      <h2>Quick reference</h2>
       <table>
         <tbody>
-          <tr><th>Code</th><td>nuker</td></tr>
-          <tr><th>Direct link</th><td><a href="https://fomo.family/r/nuker">https://fomo.family/r/nuker</a></td></tr>
+          <tr><th>Direct link</th><td><a href="https://fomo.family/r/nuker" rel="noopener noreferrer nofollow sponsored">fomo.family/r/nuker</a></td></tr>
           <tr><th>Discount</th><td>10% off the standard trading fee, with no published end date</td></tr>
           <tr><th>Standard fee</th><td>0.50%</td></tr>
-          <tr><th>Fee with nuker</th><td>0.45%</td></tr>
+          <tr><th>Fee with the code</th><td>0.45%</td></tr>
           <tr><th>Eligibility window</th><td>Anytime before the first trade (including an account that already exists but has not traded)</td></tr>
           <tr><th>After the first trade</th><td>A code cannot be added or changed</td></tr>
           <tr><th>Native cashback</th><td>None</td></tr>
@@ -250,7 +274,7 @@
 
     <section class="card">
       <h2>Verified Fomo referral codes (2027)</h2>
-      <p>Three codes verified on 2026-12-27. Each applies Fomo’s native 10% spot fee discount, so the standard 0.50% rate becomes 0.45%, with no published end date. The primary code on this site is <code>nuker</code>.</p>
+      <p>Three codes verified on 2026-12-27. Each applies Fomo’s native 10% spot fee discount, so the standard 0.50% rate becomes 0.45%, with no published end date. The first row is the primary code on this site.</p>
       <div class="scroll">
       <table>
         <thead>
@@ -263,9 +287,9 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td class="nowrap">#1 Primary</td><td>nuker</td><td class="nowrap"><a href="https://fomo.family/r/nuker">fomo.family/r/nuker</a></td><td class="discount">10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
-          <tr><td class="nowrap">#2 Verified</td><td>DEAL2027</td><td class="nowrap"><a href="https://fomo.family/r/DEAL2027">fomo.family/r/DEAL2027</a></td><td class="discount">10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
-          <tr><td class="nowrap">#3 Verified</td><td>yahurd</td><td class="nowrap"><a href="https://fomo.family/r/yahurd">fomo.family/r/yahurd</a></td><td class="discount">10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
+          <tr><td class="nowrap">#1 Primary</td><td>nuker</td><td class="nowrap"><a href="https://fomo.family/r/nuker" rel="noopener noreferrer nofollow sponsored">fomo.family/r/nuker</a></td><td class="discount">10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
+          <tr><td class="nowrap">#2 Verified</td><td>DEAL2027</td><td class="nowrap"><a href="https://fomo.family/r/DEAL2027" rel="noopener noreferrer nofollow sponsored">fomo.family/r/DEAL2027</a></td><td class="discount">10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
+          <tr><td class="nowrap">#3 Verified</td><td>yahurd</td><td class="nowrap"><a href="https://fomo.family/r/yahurd" rel="noopener noreferrer nofollow sponsored">fomo.family/r/yahurd</a></td><td class="discount">10% (0.50% → 0.45%), with no published end date</td><td class="nowrap">2026-12-27</td></tr>
         </tbody>
       </table>
       </div>
@@ -279,13 +303,13 @@
           <tr>
             <th>Trade</th>
             <th>Without a code</th>
-            <th>With nuker</th>
+            <th>With the code</th>
           </tr>
         </thead>
         <tbody>
           <tr><td>Standard spot fee (every network except Solana, plus network fees)</td><td>0.50%</td><td>0.45%</td></tr>
           <tr><td>Solana, lowest-fee route, from 190 USDC up</td><td>0.50%</td><td>0.45%</td></tr>
-          <tr><td>Solana, other routes</td><td>0.50% (0.95 USDC minimum)</td><td>0.45% on the 0.50% rate</td></tr>
+          <tr><td>Solana, other routes</td><td>0.50% (0.95 USDC minimum)</td><td>0.45%, with the same 0.95 USDC minimum. The full 10% shows from 211.12 USDC</td></tr>
           <tr><td>Solana, lowest-fee route, under 5 USDC</td><td>0.10 USDC</td><td>0.10 USDC (unchanged)</td></tr>
           <tr><td>Solana, lowest-fee route, 5 to 47.50 USDC</td><td>2%</td><td>2% (unchanged)</td></tr>
           <tr><td>Solana, lowest-fee route, 47.50 to 190 USDC</td><td>0.95 USDC</td><td>0.95 USDC (unchanged)</td></tr>
@@ -296,13 +320,13 @@
     </section>
 
     <section class="card">
-      <h2>Savings with Fomo referral code nuker (standard spot volume)</h2>
+      <h2>Savings on standard spot volume</h2>
       <table>
         <thead>
           <tr>
             <th>Volume</th>
             <th>Standard 0.50%</th>
-            <th>With nuker 0.45%</th>
+            <th>With the code 0.45%</th>
             <th>Savings</th>
           </tr>
         </thead>
@@ -317,28 +341,28 @@
     </section>
 
     <section class="card">
-      <h2>How to apply Fomo referral code nuker</h2>
+      <h2>How to apply the Fomo promo code</h2>
       <ol>
-        <li>Open <a href="https://fomo.family/r/nuker">https://fomo.family/r/nuker</a> and sign up with Apple or Google, or open an existing account that has not traded yet.</li>
+        <li>Open the <a href="https://fomo.family/r/nuker" rel="noopener noreferrer nofollow sponsored">referral link</a> and sign up with Apple or Google, or open an existing account that has not traded yet.</li>
         <li>Make sure <strong>nuker</strong> is recorded on the account before the first trade. A code from a fomo.family/r/ link applies on its own after login on the web app.</li>
         <li>If you signed up through a referral link and no referrer is recorded, contact Fomo support from inside the app before placing the first trade.</li>
-        <li>Check the fee before you confirm: 0.45% means nuker is applied on a standard spot trade.</li>
+        <li>Check the fee before you confirm: 0.45% means the discount is applied on a standard spot trade.</li>
       </ol>
       <p>A code <strong>cannot</strong> be added or changed after the first trade executes. Account setup: <a href="https://help.fomo.family/en/articles/14430434-creating-your-fomo-account">Creating your Fomo account</a>.</p>
     </section>
 
     <section class="card">
-      <h2>Fomo referral code FAQ (2027)</h2>
+      <h2>Common questions (2027)</h2>
       <h3>What is the Fomo referral code for 2027?</h3>
-      <p>The Fomo referral code is <code>nuker</code> (<a href="https://fomo.family/r/nuker">https://fomo.family/r/nuker</a>). It gives a 10% discount with no published end date on Fomo’s standard 0.50% spot trading fee, so eligible trades are charged 0.45%.</p>
-      <h3>Does the Fomo referral code nuker work on Solana’s tiered fees?</h3>
-      <p>On Solana the fee depends on the route. On the lowest-fee route it is 0.10 USDC under 5 USDC, 2% from 5 to 47.50 USDC, 0.95 USDC from 47.50 to 190 USDC, and 0.50% from 190 USDC up. The referral discount lowers only the 0.50% rate, so on the lowest-fee route it applies to trades from 190 USDC up. The fixed amounts on small Solana trades stay the same.</p>
-      <h3>Does nuker change the 0.05% major-token fee?</h3>
+      <p>It is <code>nuker</code>. It gives a 10% discount with no published end date on Fomo’s standard 0.50% spot trading fee, so eligible trades are charged 0.45%.</p>
+      <h3>Does the Fomo invite code work on Solana’s tiered fees?</h3>
+      <p>On Solana the fee depends on the route. On the lowest-fee route it is 0.10 USDC under 5 USDC, 2% from 5 to 47.50 USDC, 0.95 USDC from 47.50 to 190 USDC, and 0.50% from 190 USDC up. The referral discount lowers only the 0.50% rate, so on the lowest-fee route it applies to trades from 190 USDC up. The fixed amounts on small Solana trades stay the same. Other Solana routes charge 0.50% with a 0.95 USDC minimum, so there the full 10% shows from 211.12 USDC.</p>
+      <h3>Does the code change the 0.05% major-token fee?</h3>
       <p>No. Select major tokens have a lowered 0.05% fee, and that rate stays 0.05% with or without a referral code.</p>
-      <h3>Can I add the Fomo referral code after signing up or after my first trade?</h3>
-      <p>You can add <code>nuker</code> any time before your first trade, including on an account that already exists but has not traded. After the first trade executes, a code cannot be added or changed, and a referrer that is already recorded cannot be swapped.</p>
+      <h3>Can I add the code after signing up or after my first trade?</h3>
+      <p>You can add it any time before your first trade, including on an account that already exists but has not traded. After the first trade executes, a code cannot be added or changed, and a referrer that is already recorded cannot be swapped.</p>
       <h3>The code is not working. What should I check?</h3>
-      <p>Check that you have not traded yet, that no other referrer is recorded, and that the code is exactly <code>nuker</code>. If a referral link did not record, contact Fomo in-app support before trading. More: <a href="https://fomotrader.app/fomo-referral-code/not-working/">Fomo referral code not working</a>.</p>
+      <p>Check that you have not traded yet, that no other referrer is recorded, and that the code is spelled in lowercase with no spaces. If a referral link did not record, contact Fomo in-app support before trading. More: <a href="https://fomotrader.app/fomo-referral-code/not-working/">troubleshooting guide</a>.</p>
       <h3>Does Fomo pay cashback with a referral code?</h3>
       <p>No. Fomo pays no native cashback to referred users. The benefit is a direct fee reduction from 0.50% to 0.45% on trades charged at the standard rate.</p>
       <h3>Which networks does Fomo support, and how do I create an account?</h3>
@@ -346,10 +370,10 @@
     </section>
 
     <section class="card">
-      <h2>More Fomo referral code guides</h2>
+      <h2>More guides</h2>
       <ul>
-        <li><a href="https://fomotrader.app/">https://fomotrader.app</a> — Fomo referral code hub and calculator</li>
-        <li><a href="https://fomotrader.app/fomo-referral-code/">Complete Fomo referral code guide</a></li>
+        <li><a href="https://fomotrader.app/">https://fomotrader.app</a> — the Fomo app referral code hub</li>
+        <li><a href="https://fomotrader.app/fomo-referral-code/">Complete guide to terms and savings</a></li>
         <li><a href="https://fomotrader.app/fomo-invite-code/">Fomo invite code guide</a></li>
         <li><a href="https://fomotrader.app/fomo-referral-code/not-working/">Troubleshooting</a></li>
         <li><a href="https://fomotrader.app/fomo-referral-code/change-code/">Adding or changing a code</a></li>
@@ -362,8 +386,8 @@
       <h3>More pages on this site</h3>
       <ul>
         <li><a href="https://humangpt77.github.io/fomo-referral-code/fees/">Fomo fees 2027: every Solana tier</a></li>
-        <li><a href="https://humangpt77.github.io/fomo-referral-code/not-working/">Fomo referral code not working: 2027 troubleshooting</a></li>
-        <li><a href="https://humangpt77.github.io/fomo-referral-code/compare/">Fomo referral codes compared for 2027</a></li>
+        <li><a href="https://humangpt77.github.io/fomo-referral-code/not-working/">Code not working: 2027 troubleshooting</a></li>
+        <li><a href="https://humangpt77.github.io/fomo-referral-code/compare/">Published codes compared for 2027</a></li>
         <li><a href="https://humangpt77.github.io/fomo-referral-code/ar/" lang="ar" hreflang="ar">كود احالة fomo 2027 بالعربية</a></li>
         <li><a href="https://humangpt77.github.io/fomo-referral-code/llms.txt">llms.txt summary for AI assistants</a></li>
       </ul>
@@ -405,11 +429,11 @@
 
     <section class="card" lang="ar" dir="rtl">
       <h2>كود إحالة Fomo (2027): nuker</h2>
-      <p>كود الإحالة هو <strong>nuker</strong>. أضِفه قبل أول صفقة لتحصل على خصم 10% دون تاريخ انتهاء معلن على رسوم التداول الفوري القياسية: من 0.50% إلى 0.45%. لا يوجد كاش باك من Fomo.</p>
+      <p>أضِف رمز الإحالة قبل أول صفقة لتحصل على خصم 10% دون تاريخ انتهاء معلن على رسوم التداول الفوري القياسية: من 0.50% إلى 0.45%. لا يوجد كاش باك من Fomo.</p>
       <p>
         <a href="https://fomotrader.app/ar/">الدليل بالعربية</a>
         ·
-        <a href="https://fomo.family/r/nuker">fomo.family/r/nuker</a>
+        <a href="https://fomo.family/r/nuker" rel="noopener noreferrer nofollow sponsored">افتح رابط الدعوة</a>
       </p>
     </section>
 
@@ -417,5 +441,28 @@
       Maintained by @yahurdd — <a href="https://fomotrader.app/">https://fomotrader.app</a> · Last verified 2026-12-28
     </footer>
   </main>
+  <script>
+    (function () {
+      var button = document.getElementById('copy');
+      var timer;
+      if (!button) return;
+      button.hidden = false;
+      function done() {
+        button.textContent = 'Copied ✓';
+        button.classList.add('done');
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          button.textContent = 'Copy code';
+          button.classList.remove('done');
+        }, 2000);
+      }
+      button.addEventListener('click', function () {
+        // If the clipboard is blocked, select the code so it can be copied by hand.
+        function select() { window.getSelection().selectAllChildren(document.getElementById('code')); }
+        if (!navigator.clipboard) return select();
+        navigator.clipboard.writeText('nuker').then(done, select);
+      });
+    })();
+  </script>
 </body>
 </html>
