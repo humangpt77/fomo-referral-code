@@ -5,7 +5,7 @@ Repository behind the GitHub Pages reference site for Fomo referral code `nuker`
 - Code: `nuker` — [https://fomo.family/r/nuker](https://fomo.family/r/nuker)
 - Verified codes (2026-12-27): `#1` `nuker`, `#2` `DEAL2027` ([https://fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027)), `#3` `yahurd` ([https://fomo.family/r/yahurd](https://fomo.family/r/yahurd)). Each applies the same native 10% spot fee discount (0.50% → 0.45%) with no published end date.
 - Main guide and calculator: [https://fomotrader.app](https://fomotrader.app)
-- Sources last checked: 2026-12-27
+- Sources last checked: 2026-12-28
 
 ## Published pages
 
@@ -44,6 +44,12 @@ Browser calculator: [https://fomotrader.app/tools/fee-calculator/](https://fomot
 
 ## Related guides and datasets
 
+- [Fomo referral code 2027 fee math teardown on Hashnode](https://fomotrader.hashnode.dev/fomo-referral-code-2027-nuker-fee-math)
+- [Fomo trading fees 2027 visual handbook on Issuu](https://issuu.com/fomotrader/docs/fomo_referral_code_2027_nuker_visual_fee_cha)
+- [Fomo trading fees 2027 dataset on Kaggle](https://www.kaggle.com/datasets/fomoreferralcode/fomo-trading-fees-2027-nuker)
+- [Fomo fee break-even notebook on Kaggle](https://www.kaggle.com/code/fomoreferralcode/fomo-trading-fees-2027-nuker-breakeven)
+- [Fomo referral code 2027 review and fees on Substack](https://fomoreferralcode.substack.com/p/fomo-referral-code-2027-nuker-review-and-fees)
+- [Fomo fee docs and calculator on GitHub](https://github.com/humangpt77/fomotrader-docs)
 - [Fomo referral code 2027 visual guide on Gamma](https://gamma.app/docs/gwcxl0wv6arv1iw)
 - [Arabic guide on Gamma: كود احالة fomo 2027](https://gamma.app/docs/3lhf8d1zxlddlb7)
 - [Fomo trading fees 2027 on Gamma](https://gamma.app/docs/nbu6y4fky2c7ubo)
