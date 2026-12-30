@@ -56,8 +56,6 @@ Browser calculator: [https://fomotrader.app/tools/fee-calculator/](https://fomot
 - [Fomo referral code 2027 quick-start hub on Google Sites](https://sites.google.com/view/fomo-referral-code-2027-nuker/start)
 - [Arabic quick-start guide on Google Sites](https://sites.google.com/view/fomo-referral-code-2027-nuker/ar)
 - [Solana fee math on Google Sites](https://sites.google.com/view/fomo-referral-code-2027-nuker/solana-fee-math)
-- [Fomo referral code 2027 dataset on Hugging Face](https://huggingface.co/datasets/fomofamily/fomo-referral-code-2027)
-- [Fomo invite code 2027 dataset on Hugging Face](https://huggingface.co/datasets/fomofamily/fomo-invite-code-2027)
 - [Fomo referral code 2027 guide on Beehiiv](https://fomo-family-referral-code.beehiiv.com/p/fomo-referral-code-2027-nuker)
 - [Fomo referral code 2027: what it discounts and what it doesn't on Medium](https://medium.com/@fomo_referral_code/fomo-referral-code-2027-nuker-what-it-discounts-and-what-it-doesnt-a5aa4d89c4b0)
 
