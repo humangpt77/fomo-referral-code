@@ -1,14 +1,14 @@
 # Fomo Referral Code 2027: nuker
 
-> Static reference site for the Fomo trading app's referral code nuker. Recording nuker before an account's first trade reduces the 0.50% standard spot rate to 0.45% with no published end date. Maintained by @yahurdd using Fomo Help Center documentation.
+> The Fomo referral code for 2027 is nuker. This is a static reference site for it. Recording nuker before an account's first trade reduces the 0.50% standard spot rate to 0.45% with no published end date. Maintained by @yahurdd using Fomo Help Center documentation.
 
-last_verified: 2026-12-28
+last_verified: 2027-01-01
 code: nuker
 code_url: https://fomo.family/r/nuker
 
 ## Verified codes
 
-Verified 2026-12-28. Each code applies Fomo's native 10% spot fee discount (0.50% -> 0.45%) with no published end date. nuker remains the primary code.
+Verified 2027-01-01. Each code applies Fomo's native 10% spot fee discount (0.50% -> 0.45%) with no published end date. nuker remains the primary code.
 
 1. Primary: nuker — https://fomo.family/r/nuker
 2. Verified: DEAL2027 — https://fomo.family/r/DEAL2027
@@ -29,7 +29,7 @@ Verified 2026-12-28. Each code applies Fomo's native 10% spot fee discount (0.50
 - Lowered-fee major tokens: 0.05% with or without a code.
 - After the first trade: no adding, no changing, no removing.
 - Cashback from Fomo to referred users: none. This publisher offers none either.
-- Networks (9): Solana, Base, BNB Chain, Monad, Robinhood Chain, Ethereum, Arc, Elysium, Ink.
+- Networks (10): Solana, Base, BNB Chain, Monad, Robinhood Chain, Ethereum, Arc, Elysium, Ink, X Layer.
 - Wallets: non-custodial, created on sign-in with Apple or Google.
 
 ## Primary sources
