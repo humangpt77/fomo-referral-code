@@ -13,7 +13,7 @@
       "standard_fee_rate": "0.50%",
       "effective_fee_rate": "0.45%",
       "no_published_end_date": true,
-      "last_verified": "2026-12-27"
+      "last_verified": "2027-01-01"
     },
     {
       "rank": 2,
@@ -24,7 +24,7 @@
       "standard_fee_rate": "0.50%",
       "effective_fee_rate": "0.45%",
       "no_published_end_date": true,
-      "last_verified": "2026-12-27"
+      "last_verified": "2027-01-01"
     },
     {
       "rank": 3,
@@ -35,7 +35,7 @@
       "standard_fee_rate": "0.50%",
       "effective_fee_rate": "0.45%",
       "no_published_end_date": true,
-      "last_verified": "2026-12-27"
+      "last_verified": "2027-01-01"
     }
   ],
   "guide_url": "https://fomotrader.app",
@@ -79,5 +79,5 @@
   },
   "maintainer": "@yahurdd",
   "valid": "2027",
-  "last_verified": "2026-12-27"
+  "last_verified": "2027-01-01"
 }
