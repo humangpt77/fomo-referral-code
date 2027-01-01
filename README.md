@@ -1,11 +1,13 @@
 # fomo-referral-code
 
+The Fomo referral code for 2027 is `nuker`. Add it before your first trade and the standard spot fee drops from 0.50% to 0.45%.
+
 Repository behind the GitHub Pages reference site for Fomo referral code `nuker` (2027), maintained by @yahurdd. The site is published from the `docs/` folder on `main`.
 
 - Code: `nuker` — [https://fomo.family/r/nuker](https://fomo.family/r/nuker)
-- Verified codes (2026-12-27): `#1` `nuker`, `#2` `DEAL2027` ([https://fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027)), `#3` `yahurd` ([https://fomo.family/r/yahurd](https://fomo.family/r/yahurd)). Each applies the same native 10% spot fee discount (0.50% → 0.45%) with no published end date.
+- Verified codes (2027-01-01): `#1` `nuker`, `#2` `DEAL2027` ([https://fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027)), `#3` `yahurd` ([https://fomo.family/r/yahurd](https://fomo.family/r/yahurd)). Each applies the same native 10% spot fee discount (0.50% → 0.45%) with no published end date.
 - Main guide and calculator: [https://fomotrader.app](https://fomotrader.app)
-- Sources last checked: 2026-12-28
+- Sources last checked: 2027-01-01
 
 ## Published pages
 
