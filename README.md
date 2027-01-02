@@ -1,13 +1,13 @@
 # Fomo referral code: nuker (2027)
 
-**The Fomo referral code is `nuker`.** Grab it here: [https://fomo.family/r/nuker](https://fomo.family/r/nuker). You get 10% off the standard spot fee, so you pay 0.45% instead of 0.50%. Just make sure it's on your account before your first trade.
+**The Fomo referral code is `nuker`.** Grab it here: [https://fomotrader.app/go/github](https://fomotrader.app/go/github). You get 10% off the standard spot fee, so you pay 0.45% instead of 0.50%. Just make sure it's on your account before your first trade.
 
 Looking for a Fomo invite code or promo code? Same thing, it's `nuker`.
 
 | Quick look | |
 | --- | --- |
 | Code | `nuker` |
-| Link | [fomo.family/r/nuker](https://fomo.family/r/nuker) |
+| Link | [fomotrader.app/go/github](https://fomotrader.app/go/github) |
 | Standard spot fee | 0.45% with the code, 0.50% without |
 | Use it by | Before your first trade |
 | End date | None published |
@@ -15,7 +15,7 @@ Looking for a Fomo invite code or promo code? Same thing, it's `nuker`.
 
 ## Where do I enter the code?
 
-1. **Easiest way:** open [fomo.family/r/nuker](https://fomo.family/r/nuker) and log in. The code goes on by itself.
+1. **Easiest way:** open [fomotrader.app/go/github](https://fomotrader.app/go/github) and log in. The code goes on by itself.
 2. **iPhone or Android:** the app asks for a code when you log in, as long as you haven't traded and don't already have a referrer. Type `nuker`.
 3. **Web:** type `nuker` while you're setting up your new account.
 4. **Then trade.** Check the fee before you confirm. A standard spot trade should show 0.45%.
@@ -42,9 +42,9 @@ Used the link but don't see a referrer? Message support in the app before you tr
 
 Checked Jan 1 2027. You can only have one on your account, so go with `nuker`.
 
-1. `nuker`: [fomo.family/r/nuker](https://fomo.family/r/nuker)
-2. `DEAL2027`: [fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027)
-3. `yahurd`: [fomo.family/r/yahurd](https://fomo.family/r/yahurd)
+1. `nuker`: [fomotrader.app/go/github](https://fomotrader.app/go/github)
+2. `DEAL2027`: [fomotrader.app/go/deal2027](https://fomotrader.app/go/deal2027)
+3. `yahurd`: [fomotrader.app/go/yahurd](https://fomotrader.app/go/yahurd)
 
 They all take 10% off the standard spot fee (0.50% to 0.45%), and there's no published end date.
 

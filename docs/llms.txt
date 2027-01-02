@@ -4,15 +4,15 @@
 
 last_verified: 2027-01-01
 code: nuker
-code_url: https://fomo.family/r/nuker
+code_url: https://fomotrader.app/go/github
 
 ## Verified codes
 
 Verified 2027-01-01. Each code applies Fomo's native 10% spot fee discount (0.50% -> 0.45%) with no published end date. nuker remains the primary code.
 
-1. Primary: nuker — https://fomo.family/r/nuker
-2. Verified: DEAL2027 — https://fomo.family/r/DEAL2027
-3. Verified: yahurd — https://fomo.family/r/yahurd
+1. Primary: nuker — https://fomotrader.app/go/github
+2. Verified: DEAL2027 — https://fomotrader.app/go/deal2027
+3. Verified: yahurd — https://fomotrader.app/go/yahurd
 
 ## Pages
 
