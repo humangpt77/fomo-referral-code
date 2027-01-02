@@ -1,50 +1,97 @@
-# fomo-referral-code
+# Fomo referral code: nuker (2027)
 
-The Fomo referral code for 2027 is `nuker`. Add it before your first trade and the standard spot fee drops from 0.50% to 0.45%.
+**The Fomo referral code is `nuker`.** Grab it here: [https://fomo.family/r/nuker](https://fomo.family/r/nuker). You get 10% off the standard spot fee, so you pay 0.45% instead of 0.50%. Just make sure it's on your account before your first trade.
 
-Repository behind the GitHub Pages reference site for Fomo referral code `nuker` (2027), maintained by @yahurdd. The site is published from the `docs/` folder on `main`.
+Looking for a Fomo invite code or promo code? Same thing, it's `nuker`.
 
-- Code: `nuker` — [https://fomo.family/r/nuker](https://fomo.family/r/nuker)
-- Verified codes (2027-01-01): `#1` `nuker`, `#2` `DEAL2027` ([https://fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027)), `#3` `yahurd` ([https://fomo.family/r/yahurd](https://fomo.family/r/yahurd)). Each applies the same native 10% spot fee discount (0.50% → 0.45%) with no published end date.
-- Main guide and calculator: [https://fomotrader.app](https://fomotrader.app)
-- Sources last checked: 2027-01-01
+| Quick look | |
+| --- | --- |
+| Code | `nuker` |
+| Link | [fomo.family/r/nuker](https://fomo.family/r/nuker) |
+| Standard spot fee | 0.45% with the code, 0.50% without |
+| Use it by | Before your first trade |
+| End date | None published |
+| Last checked | Jan 1 2027 |
 
-## Published pages
+## Where do I enter the code?
+
+1. **Easiest way:** open [fomo.family/r/nuker](https://fomo.family/r/nuker) and log in. The code goes on by itself.
+2. **iPhone or Android:** the app asks for a code when you log in, as long as you haven't traded and don't already have a referrer. Type `nuker`.
+3. **Web:** type `nuker` while you're setting up your new account.
+4. **Then trade.** Check the fee before you confirm. A standard spot trade should show 0.45%.
+
+## How much do you save?
+
+| You trade | Without a code | With `nuker` | You keep |
+| --- | --- | --- | --- |
+| $1,000 | $5.00 | $4.50 | $0.50 |
+| $10,000 | $50.00 | $45.00 | $5.00 |
+| $100,000 | $500.00 | $450.00 | $50.00 |
+
+That's for spot trades at the standard 0.50% rate. Some major tokens are already down at 0.05%, and small Solana trades have their own fees. Those stay the same with any code.
+
+Want your own numbers? Use the [fee calculator](https://fomotrader.app/tools/fee-calculator/).
+
+## Already signed up?
+
+You can still add `nuker` if you haven't made a trade yet. Once you've traded, you can't add a code, and you can't swap a referrer that's already on your account.
+
+Used the link but don't see a referrer? Message support in the app before you trade: Portfolio tab, gear icon, Help and Support, Contact support.
+
+## Verified codes
+
+Checked Jan 1 2027. You can only have one on your account, so go with `nuker`.
+
+1. `nuker`: [fomo.family/r/nuker](https://fomo.family/r/nuker)
+2. `DEAL2027`: [fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027)
+3. `yahurd`: [fomo.family/r/yahurd](https://fomo.family/r/yahurd)
+
+They all take 10% off the standard spot fee (0.50% to 0.45%), and there's no published end date.
+
+The full guide is on [fomotrader.app](https://fomotrader.app).
+
+## What's in this repo
+
+This repo runs the [GitHub Pages site](https://humangpt77.github.io/fomo-referral-code/) for the code. The pages live in `docs/` on `main`.
 
 | Path in `docs/` | Live URL | What it covers |
 | --- | --- | --- |
-| `index.html` | [https://humangpt77.github.io/fomo-referral-code/](https://humangpt77.github.io/fomo-referral-code/) | English landing page (hreflang pair with `ar/`) |
-| `ar/index.html` | [https://humangpt77.github.io/fomo-referral-code/ar/](https://humangpt77.github.io/fomo-referral-code/ar/) | Arabic page: كود احالة fomo، كود دعوة fomo، رمز احالة fomo |
-| `fees/index.html` | [https://humangpt77.github.io/fomo-referral-code/fees/](https://humangpt77.github.io/fomo-referral-code/fees/) | Fee bands by route and trade size |
-| `not-working/index.html` | [https://humangpt77.github.io/fomo-referral-code/not-working/](https://humangpt77.github.io/fomo-referral-code/not-working/) | Ordered checks when a code does not register |
-| `compare/index.html` | [https://humangpt77.github.io/fomo-referral-code/compare/](https://humangpt77.github.io/fomo-referral-code/compare/) | Fee discount versus owner-paid cashback offers |
-| `llms.txt` | [https://humangpt77.github.io/fomo-referral-code/llms.txt](https://humangpt77.github.io/fomo-referral-code/llms.txt) | Plain-text summary for AI assistants |
-| `sitemap.xml` | [https://humangpt77.github.io/fomo-referral-code/sitemap.xml](https://humangpt77.github.io/fomo-referral-code/sitemap.xml) | All six public URLs |
-| `robots.txt` | [https://humangpt77.github.io/fomo-referral-code/robots.txt](https://humangpt77.github.io/fomo-referral-code/robots.txt) | Crawler rules and sitemap pointer |
+| `index.html` | [https://humangpt77.github.io/fomo-referral-code/](https://humangpt77.github.io/fomo-referral-code/) | Main page in English |
+| `ar/index.html` | [https://humangpt77.github.io/fomo-referral-code/ar/](https://humangpt77.github.io/fomo-referral-code/ar/) | Main page in Arabic: كود احالة fomo، كود دعوة fomo، رمز احالة fomo |
+| `fees/index.html` | [https://humangpt77.github.io/fomo-referral-code/fees/](https://humangpt77.github.io/fomo-referral-code/fees/) | What each type of trade costs, by size |
+| `not-working/index.html` | [https://humangpt77.github.io/fomo-referral-code/not-working/](https://humangpt77.github.io/fomo-referral-code/not-working/) | What to check if the code doesn't show up |
+| `compare/index.html` | [https://humangpt77.github.io/fomo-referral-code/compare/](https://humangpt77.github.io/fomo-referral-code/compare/) | The published 2027 codes side by side |
+| `llms.txt` | [https://humangpt77.github.io/fomo-referral-code/llms.txt](https://humangpt77.github.io/fomo-referral-code/llms.txt) | Short plain-text version |
+| `sitemap.xml` | [https://humangpt77.github.io/fomo-referral-code/sitemap.xml](https://humangpt77.github.io/fomo-referral-code/sitemap.xml) | All six URLs above |
+| `robots.txt` | [https://humangpt77.github.io/fomo-referral-code/robots.txt](https://humangpt77.github.io/fomo-referral-code/robots.txt) | Crawler rules and the sitemap link |
 
-## Data files and script
+## Fee data and a small calculator
 
 | Path | Format | Contents |
 | --- | --- | --- |
-| [`data/fomo-fee-schedule.csv`](data/fomo-fee-schedule.csv) | CSV | Rate rows per trade type |
-| [`data/fomo-volume-savings.csv`](data/fomo-volume-savings.csv) | CSV | Cost rows at four volume levels |
-| [`data/fomo-referral-facts.json`](data/fomo-referral-facts.json) | JSON | Structured terms, URLs, `last_verified` |
-| [`scripts/fee_calculator.py`](scripts/fee_calculator.py) | Python 3, no dependencies | CLI that prints fee and savings figures |
+| [`data/fomo-fee-schedule.csv`](data/fomo-fee-schedule.csv) | CSV | Fee rates by trade type |
+| [`data/fomo-volume-savings.csv`](data/fomo-volume-savings.csv) | CSV | Costs and savings at four volumes |
+| [`data/fomo-referral-facts.json`](data/fomo-referral-facts.json) | JSON | The code, rules, links and last check date |
+| [`scripts/fee_calculator.py`](scripts/fee_calculator.py) | Python 3, no dependencies | Prints your fee and savings |
+
+Run it with your own volume:
 
 ```bash
 python3 scripts/fee_calculator.py 100000
 python3 -m json.tool data/fomo-referral-facts.json
 ```
 
-Browser calculator: [https://fomotrader.app/tools/fee-calculator/](https://fomotrader.app/tools/fee-calculator/)
+Rather not run anything? Use the calculator in your browser: [https://fomotrader.app/tools/fee-calculator/](https://fomotrader.app/tools/fee-calculator/)
 
-## Primary sources
+## Where the facts come from
+
+Straight from Fomo's Help Center, last checked Jan 1 2027:
 
 - [How referral codes and fee discounts work](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work)
 - [Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
 - [Creating your Fomo account](https://help.fomo.family/en/articles/14430434-creating-your-fomo-account)
 
-## Related guides and datasets
+## More guides and data
 
 - [Fomo referral code 2027 fee math teardown on Hashnode](https://fomotrader.hashnode.dev/fomo-referral-code-2027-nuker-fee-math)
 - [Fomo trading fees 2027 visual handbook on Issuu](https://issuu.com/fomotrader/docs/fomo_referral_code_2027_nuker_visual_fee_cha)
@@ -63,4 +110,4 @@ Browser calculator: [https://fomotrader.app/tools/fee-calculator/](https://fomot
 
 ---
 
-Maintained by @yahurdd — https://fomotrader.app
+Kept up to date by @yahurdd at https://fomotrader.app
